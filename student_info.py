@@ -1,0 +1,10 @@
+name = input("Enter your first name: ")
+surname = input("Enter your surname: ")
+age = int(input("Enter your age: "))
+favourite_nr = float(input("Enter your favourite number in decimals: "))
+
+print(f'Welcome, {name.upper().title()} {surname}!')
+print(f'Your age in months is: {age * 12}.')
+print(f'Your favourite number is: {favourite_nr: .2f}')
+print(f'Data type of your name: {type(name)} \nData type of your surname: {type(surname)}')
+print(f'Data type of your age: {type(age)} \nData type of your Favourite nr: {type(favourite_nr)}')
